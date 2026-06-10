@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "Joint despeckling and thermal noise compensation: Application to Sentinel-1 images of the Arctic"
+authors:
+  - family-names: "Meraoumia"
+    given-names: "Inès"
+  - family-names: "Ratha"
+    given-names: "Debanshu"
+  - family-names: "Dalsasso"
+    given-names: "Emanuele"
+  - family-names: "Lohse"
+    given-names: "Johannes"
+  - family-names: "Tupin"
+    given-names: "Florence"
+  - family-names: "Marinoni"
+    given-names: "Andrea"
+  - family-names: "Denis"
+    given-names: "Loïc"
+abstract: "Code and information for the joint despeckling and thermal noise compensation approach applied to Sentinel-1 Arctic images, as described in the IEEE Transactions on Geoscience and Remote Sensing paper."
+type: software
